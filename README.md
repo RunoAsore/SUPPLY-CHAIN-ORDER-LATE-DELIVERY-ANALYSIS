@@ -14,3 +14,14 @@ Management needs a clearer picture of where delays occur, which shipping methods
 I took the raw dataset through a structured analytics workflow: data inspection and cleaning, SQL-based business analysis, and then the development of an interactive Power BI dashboard.
 
 The goal is not simply to report numbers, but to make the data useful for understanding fulfilment performance and supporting better operational decisions.
+
+
+## 🎯 Project Objectives
+- Measure the proportion of orders delivered late, on time, early, and cancelled.
+- Identify shipping modes with the highest late-delivery rates and average delays.
+- Compare delivery performance across markets and order regions.
+- Identify the product categories generating the highest sales and profit.
+- Highlight product categories with negative total profit.
+- Examine monthly and yearly sales and order-volume trends.
+- Compare the profitability of late orders with on-time orders.
+- - Present the key findings in an interactive Power BI dashboard.
