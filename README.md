@@ -29,5 +29,7 @@ The goal is not simply to report numbers, but to make the data useful for unders
 ## 🗂️ Dataset
 
 **Dataset:** DataCo Smart Supply Chain for Big Data Analysis
+
 **Raw file:** DataCoSupplyChainDataset.csv
+
 **Dataset size:** Approximately 180,000 order-line records and 53 columns.
