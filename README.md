@@ -24,4 +24,10 @@ The goal is not simply to report numbers, but to make the data useful for unders
 - Highlight product categories with negative total profit.
 - Examine monthly and yearly sales and order-volume trends.
 - Compare the profitability of late orders with on-time orders.
-- - Present the key findings in an interactive Power BI dashboard.
+- Present the key findings in an interactive Power BI dashboard.
+
+## 🗂️ Dataset
+
+**Dataset:** DataCo Smart Supply Chain for Big Data Analysis
+**Raw file:** DataCoSupplyChainDataset.csv
+**Dataset size:** Approximately 180,000 order-line records and 53 columns.
