@@ -33,3 +33,20 @@ The goal is not simply to report numbers, but to make the data useful for unders
 **Raw file:** DataCoSupplyChainDataset.csv
 
 **Dataset size:** Approximately 180,000 order-line records and 53 columns.
+
+The dataset contains order and shipping dates, scheduled and actual shipping durations, delivery status, shipping mode, market, order region, product category, customer segment, sales, discounts and profit-related fields etc.
+
+**Dataset source:** https://www.kaggle.com/datasets/shashwatwork/dataco-smart-supply-chain-for-big-data-analysis
+
+
+## 🧰 Tools & Technologies
+
+**Microsoft Excel:** Initial data inspection, cleaning, date preparation and data-quality checks.
+
+**SQL:** Querying the cleaned data, calculating KPI and answering the business questions.
+
+**Microsoft Power BI:** Data modelling, measures, interactive visuals and dashboard development.
+
+
+
+
