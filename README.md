@@ -346,3 +346,19 @@ WHERE RowNum = 1
   )
 GROUP BY DeliveryStatus
 ORDER BY TotalProfit DESC;
+
+**3. Interactive Dashboard --- Power BI**:
+The final dashboard brings the analysis together in a format that allows users to explore delivery performance and business results.
+
+**KPI Cards**
+- Total Orders
+- Total Sales
+- Total Profit
+- Late Delivery %
+- Average Delay (Days)
+
+**Interactive Slicers**
+- Year
+- Market
+- Shipping Mode
+- Customer Segment
