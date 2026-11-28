@@ -87,16 +87,16 @@ Select * From ACACapstoneProject
 **--1 What share of orders is delivered late, on time, early and cancelled?**
 
 SELECT
-    DeliveryStatus,
-    COUNT(*) AS TotalOrders
+DeliveryStatus,
+COUNT(*) AS TotalOrders
 FROM ACACapstoneProject
 GROUP BY DeliveryStatus
 ORDER BY TotalOrders DESC;
 
 
 SELECT
-    OrderStatus,
-    COUNT(*) AS TotalOrders
+OrderStatus,
+COUNT(*) AS TotalOrders
 FROM ACACapstoneProject
 GROUP BY OrderStatus
 ORDER BY TotalOrders DESC;
@@ -106,27 +106,27 @@ ORDER BY TotalOrders DESC;
 
 WITH OrderDelivery AS
 (
-    SELECT DISTINCT
-        OrderID,
-        DeliveryStatus
-    FROM ACACapstoneProject
-    WHERE OrderID IS NOT NULL
+SELECT DISTINCT
+OrderID,
+DeliveryStatus
+FROM ACACapstoneProject
+WHERE OrderID IS NOT NULL
 ),
 TotalOrders AS
 (
-    SELECT COUNT(DISTINCT OrderID) AS TotalOrders
-    FROM ACACapstoneProject
+SELECT COUNT(DISTINCT OrderID) AS TotalOrders
+FROM ACACapstoneProject
 )
 SELECT
-    DeliveryStatus,
-    COUNT(*) AS NumberOfOrders,
-    CONCAT(
-        CAST(
-            COUNT(*) * 100.0 / TotalOrders
-            AS DECIMAL(6,2)
-        ),
-        '%'
-    ) AS PercentageShare
+DeliveryStatus,
+COUNT(*) AS NumberOfOrders,
+CONCAT(
+CAST(
+COUNT(*) * 100.0 / TotalOrders
+AS DECIMAL(6,2)
+),
+'%'
+) AS PercentageShare
 FROM OrderDelivery
 CROSS JOIN TotalOrders
 GROUP BY DeliveryStatus, TotalOrders
