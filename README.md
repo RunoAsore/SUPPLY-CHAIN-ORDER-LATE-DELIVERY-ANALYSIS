@@ -48,5 +48,26 @@ The dataset contains order and shipping dates, scheduled and actual shipping dur
 **Microsoft Power BI:** Data modelling, measures, interactive visuals and dashboard development.
 
 
+## Git & GitHub Version control, project documentation and sharing the work.
 
+## 🔍 Project Workflow
 
+**1. Data Understanding & Preparation --- Excel**
+Before analysis, I will inspect the raw file, understand the available fields and prepare the data for reliable reporting.
+
+Planned cleaning and preparation tasks:
+
+- Remove columns that have no analytical value or contain masked/sensitive information:
+  - *Customer Email*
+  - *Customer Password*
+  - *Product Description* (empty)
+  - *Product Image*
+  - *Order Zipcode* (mostly blank)
+- Combine *Customer Fname* and *Customer Lname* into a *Customer Name* field where required for analysis.
+- Convert *order date (DateOrders)* and *shipping date (DateOrders)* into proper date fields.
+- Extract the order year and month for trend analysis.
+- Create a calculated *Delay_Days* field:
+  *Delay_Days = Days for shipping (real) - Days for shipment (scheduled)*
+- Check for duplicate order-item rows and investigate negative sales values.
+- Standardize text fields by trimming unnecessary spaces and applying consistent casing to category and region names.
+- Record removed columns, data-quality issues and any filtering or limitations in the project log.
