@@ -106,6 +106,20 @@ The final dashboard brings the analysis together in a format that allows users t
 - Customer Segment
 
 
+
+## 💡 Business Value
+This analysis is intended to help management:
+
+- Understand the scale of late deliveries.
+- Identify shipping modes and locations that may need operational attention.
+- Compare delivery performance using consistent measures.
+- Recognize product categories that contribute most to sales and profit.
+- Identify categories that may be reducing overall profitability.
+- Understand how delivery performance relates to financial outcomes.
+- Make more informed decisions about fulfilment, shipping and product performance.
+
+
+
 ## 📐 DAX Measures
 
 <details>
@@ -160,13 +174,4 @@ CALCULATE(
 
 ```
 
-## 💡 Business Value
-This analysis is intended to help management:
 
-- Understand the scale of late deliveries.
-- Identify shipping modes and locations that may need operational attention.
-- Compare delivery performance using consistent measures.
-- Recognize product categories that contribute most to sales and profit.
-- Identify categories that may be reducing overall profitability.
-- Understand how delivery performance relates to financial outcomes.
-- Make more informed decisions about fulfilment, shipping and product performance.
