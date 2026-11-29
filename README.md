@@ -82,6 +82,7 @@ After cleaning and validating the dataset, I used SQL to answer the core busines
 4. What is the average delivery delay, in days, for each shipping mode?
 
 **Product & Profitability Performance**
+
 5. Which 10 product categories have the highest sales, and which have the highest profit?
 6. Which product categories have negative total profit?
 7. How does total profit on late orders compare with profit on on-time orders?
@@ -97,7 +98,7 @@ The final dashboard brings the analysis together in a format that allows users t
 - Total Sales
 - Total Profit
 - Late Delivery %
-- Average Delay (Days)*
+- Average Delay (Days)
 
 **Interactive Slicers**
 - Year
