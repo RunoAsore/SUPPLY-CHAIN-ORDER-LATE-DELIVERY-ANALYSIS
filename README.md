@@ -88,6 +88,7 @@ After cleaning and validating the dataset, I used SQL to answer the core busines
 7. How does total profit on late orders compare with profit on on-time orders?
 
 **Sales & Order Trends**
+
 8. How do sales and order counts trend by year and month?
 
 ## 3. Interactive Dashboard --- Power BI:
