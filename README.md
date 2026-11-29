@@ -119,6 +119,18 @@ This analysis is intended to help management:
 - Make more informed decisions about fulfilment, shipping and product performance.
 
 
+## Conclussion
+This project is part of my practical data analytics learning journey, focused on applying analytical tools to a business problem and communicating findings clearly.
+
+
+## Author
+
+**Runo Asore**
+Entry- Level Data Analyst | Excel Enthusiast • SQL • Power Bi
+
+[![LikedIn](https://img.shields.io/badge/LinkedIn-Connect-blue)](https://www.linkedin.com/in/runo-asore-bb0411409)
+[![Twitter/X](https://img.shields.io/badge/X-Follow-black)](https://x.com/AsoreRuno)
+
 
 ## 📐 DAX Measures
 
