@@ -92,12 +92,12 @@ After cleaning and validating the dataset, I used SQL to answer the core busines
 **3. Interactive Dashboard --- Power BI**:
 The final dashboard brings the analysis together in a format that allows users to explore delivery performance and business results.
 
-**KPI Cards**:
-*- Total Orders*
-*- Total Sales*
-*- Total Profit*
-*- Late Delivery %*
-*- Average Delay (Days)*
+**KPI Cards**
+- Total Orders
+- Total Sales
+- Total Profit
+- Late Delivery %
+- Average Delay (Days)*
 
 **Interactive Slicers**
 - Year
